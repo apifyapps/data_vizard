@@ -37,3 +37,9 @@ circle.parent:hover {
 circle.child {
   pointer-events: none;
 }
+
+.face img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}

@@ -1,27 +1,28 @@
 .content
   .row
-    .span8.title
-      DataVizard : 
+    .col-md-8.title
+      DataVizard :
       %span
-        %select#mapName
+        %select#mapName.form-select.d-inline-block.w-auto
           %option
             Forbes Billionaires
   .row
-    .span4.caption
+    .col-md-4.caption
       Built with
-      %a{href: "http://apify.heroku.com/resources/4feb6e3b20612e0001000004", target: '_blank'}
+      %a{href: 'http://apify.heroku.com/resources/4feb6e3b20612e0001000004', target: '_blank', rel: 'noopener'}
         APIfy.
   .row
-    &nbsp;
+    .col-12
+      #source-notice.alert.alert-warning.d-none{role: 'status'}
   .row
-    .span4.offset8
+    .col-md-4.offset-md-8
       .face
-        %img{src: "http://placehold.it/50x50"}
+        %img{src: '/img/placeholder.svg', alt: '', width: 50, height: 50}
       .rank
         \#
         %span.value
       .name
       .country
       .networth
-    .span12
+    .col-12
       %p#chart

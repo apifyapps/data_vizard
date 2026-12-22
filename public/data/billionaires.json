@@ -1,0 +1,242 @@
+[
+  {
+    "rank": 1,
+    "name": "Avery Sample",
+    "country": "United States",
+    "networth": "$69 B",
+    "age": 72,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 2,
+    "name": "Blake Mockley",
+    "country": "Germany",
+    "networth": "$61 B",
+    "age": 56,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 3,
+    "name": "Casey Placeholder",
+    "country": "Nigeria",
+    "networth": "$44 B",
+    "age": 81,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 4,
+    "name": "Devon Fixture",
+    "country": "Hong Kong",
+    "networth": "$41 B",
+    "age": 75,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 5,
+    "name": "Emery Testwell",
+    "country": "Italy",
+    "networth": "$37.5 B",
+    "age": 63,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 6,
+    "name": "Finley Dummond",
+    "country": "India",
+    "networth": "$36 B",
+    "age": 0,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 7,
+    "name": "Harper Stubbs",
+    "country": "Australia",
+    "networth": "$31 B",
+    "age": 48,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 8,
+    "name": "Jordan Fakeworth",
+    "country": "Sweden",
+    "networth": "$30 B",
+    "age": 52,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 9,
+    "name": "Kendall Demoro",
+    "country": "Canada",
+    "networth": "$26 B",
+    "age": 94,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 10,
+    "name": "Logan Exampleton",
+    "country": "Spain",
+    "networth": "$25 B",
+    "age": 67,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 11,
+    "name": "Morgan Sample",
+    "country": "Russia",
+    "networth": "$24.6 B",
+    "age": "",
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 12,
+    "name": "Noel Mockley",
+    "country": "France",
+    "networth": "$24 B",
+    "age": 58,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 13,
+    "name": "Parker Placeholder",
+    "country": "Japan",
+    "networth": "$22.5 B",
+    "age": 77,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 14,
+    "name": "Quinn Fixture",
+    "country": "Mexico",
+    "networth": "$22 B",
+    "age": 44,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 15,
+    "name": "Reese Testwell",
+    "country": "Brazil",
+    "networth": "$20.7 B",
+    "age": 69,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 16,
+    "name": "Rowan Dummond",
+    "country": "United States",
+    "networth": "$20 B",
+    "age": 86,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 17,
+    "name": "Sage Stubbs",
+    "country": "Germany",
+    "networth": "$19.6 B",
+    "age": 38,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 18,
+    "name": "Skyler Fakeworth",
+    "country": "Nigeria",
+    "networth": "$19 B",
+    "age": 71,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 19,
+    "name": "Taylor Demoro",
+    "country": "Hong Kong",
+    "networth": "$18.4 B",
+    "age": 60,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 20,
+    "name": "Hayden Exampleton",
+    "country": "Italy",
+    "networth": "$18 B",
+    "age": 0,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 21,
+    "name": "Jamie Sample",
+    "country": "India",
+    "networth": "$17.6 B",
+    "age": 83,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 22,
+    "name": "Remy Mockley",
+    "country": "Australia",
+    "networth": "$17 B",
+    "age": 55,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 23,
+    "name": "Arden Placeholder",
+    "country": "Sweden",
+    "networth": "$16.4 B",
+    "age": 49,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 24,
+    "name": "Ellis Fixture",
+    "country": "Canada",
+    "networth": "$16 B",
+    "age": 79,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 25,
+    "name": "Marlow Testwell",
+    "country": "Spain",
+    "networth": "$15.9 B",
+    "age": 65,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 26,
+    "name": "Oakley Dummond",
+    "country": "Russia",
+    "networth": "$15 B",
+    "age": 90,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 27,
+    "name": "Peyton Stubbs",
+    "country": "France",
+    "networth": "$14.6 B",
+    "age": 41,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 28,
+    "name": "Sasha Fakeworth",
+    "country": "Japan",
+    "networth": "$14.3 B",
+    "age": 73,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 29,
+    "name": "Teagan Demoro",
+    "country": "Mexico",
+    "networth": "$14 B",
+    "age": 57,
+    "source": "Fictional sample data"
+  },
+  {
+    "rank": 30,
+    "name": "Wren Exampleton",
+    "country": "Brazil",
+    "networth": "$13.9 B",
+    "age": 62,
+    "source": "Fictional sample data"
+  }
+]
