@@ -22,7 +22,7 @@ class VizardTest < Minitest::Test
     assert_includes body, 'id="source-notice"'
     assert_includes body, 'src="/vendor/d3/d3.min.js"'
     assert_includes body, 'src="/javascripts/app.js"'
-    assert_includes body, 'src="/img/placeholder.svg"'
+    assert_includes body, 'src="http://placehold.it/50x50"'
   end
 
   def test_styles_are_compiled_from_scss
@@ -45,6 +45,6 @@ class VizardTest < Minitest::Test
     assert last_response.ok?
     data = JSON.parse(last_response.body)
     assert_equal 1, data.first['rank']
-    assert(data.all? { |d| d['name'] && d['networth'] && d['country'] })
+    assert(data.all? { |d| d['name'] && d['networth'] && d['country'] && d['image'] })
   end
 end

@@ -1,5 +1,6 @@
 import {
   API_URL,
+  CATEGORY20C,
   MOCK_URL,
   bubbleLabel,
   bubblePosition,
@@ -10,25 +11,29 @@ import {
   type Billionaire,
 } from './billionaires.ts';
 
-const PLACEHOLDER_IMAGE = '/img/placeholder.svg';
-const LIVE_TIMEOUT_MS = 8000;
-
 function display(d: Billionaire): void {
-  $('.face img').attr('src', d.image || PLACEHOLDER_IMAGE);
-  $('.rank .value').text(String(d.rank));
-  $('.name').text(d.name);
-  $('.country').text(d.country);
-  $('.networth').text(d.networth);
+  $('.face img').attr('src', d.image as string);
+  $('.rank .value').html(String(d.rank));
+  $('.name').html(d.name);
+  $('.country').html(d.country);
+  $('.networth').html(d.networth);
 }
 
 function bubbleChart(data: Billionaire[]): void {
   const r = 1200;
-  const fill = d3.scaleOrdinal<string, string>(d3.schemeTableau10);
+  const fill = d3.scaleOrdinal<string, string>(CATEGORY20C);
 
   const vis = d3.select('#chart').append('svg')
     .attr('width', r)
     .attr('height', r)
     .attr('class', 'bubble');
+
+  d3.select('body')
+    .append('div')
+    .style('position', 'absolute')
+    .style('z-index', '10')
+    .style('visibility', 'hidden')
+    .text('a simple tooltip');
 
   const node = vis.selectAll<SVGGElement, Billionaire>('g.node')
     .data(data)
@@ -51,6 +56,7 @@ function bubbleChart(data: Billionaire[]): void {
     .attr('dy', '.3em')
     .text(bubbleLabel);
 
+  // d3 7 passes the event first and the datum second.
   node.on('mouseover', (_event: MouseEvent, d: Billionaire) => {
     display(d);
   });
@@ -58,37 +64,20 @@ function bubbleChart(data: Billionaire[]): void {
 
 function show(payload: unknown): void {
   const data = parseBillionaires(payload);
-  if (data.length > 0) {
-    display(data[0]!);
-  }
+  display(data[0]!);
   bubbleChart(data);
-}
-
-function showMock(reason: string): void {
-  $('#source-notice')
-    .text(`${reason} Showing sample data with made-up people instead.`)
-    .removeClass('d-none');
-  $.getJSON(MOCK_URL).done(show);
 }
 
 $(() => {
   if (dataSource(window.location.search) === 'mock') {
-    showMock('Sample data was asked for with ?source=mock.');
+    $('#source-notice')
+      .text('Showing sample data with made-up people (?source=mock).')
+      .removeClass('d-none');
+    $.getJSON(MOCK_URL).done(show);
     return;
   }
 
   // jQuery 4 no longer turns a JSON request with "callback=?" into JSONP,
-  // so JSONP is asked for explicitly. A JSONP request only fails through
-  // its timeout, which is how an offline APIfy source is noticed.
-  $.ajax({ url: API_URL, dataType: 'jsonp', timeout: LIVE_TIMEOUT_MS })
-    .done((payload: unknown) => {
-      try {
-        show(payload);
-      } catch {
-        showMock('The APIfy billionaires source sent data in an unexpected shape.');
-      }
-    })
-    .fail(() => {
-      showMock('The APIfy billionaires source could not be reached.');
-    });
+  // so JSONP is asked for explicitly. Otherwise this is the original request.
+  $.ajax({ url: API_URL, dataType: 'jsonp' }).done(show);
 });

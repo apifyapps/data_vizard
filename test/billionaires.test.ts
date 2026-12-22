@@ -4,6 +4,7 @@ import { describe, it } from 'node:test';
 
 import {
   API_URL,
+  CATEGORY20C,
   MOCK_URL,
   bubbleLabel,
   bubblePosition,
@@ -18,7 +19,7 @@ const mockFile = new URL('../public/data/billionaires.json', import.meta.url);
 const sample = { rank: 1, name: 'Avery Sample', country: 'Mexico', networth: '$69 B', age: 72 };
 
 describe('dataSource', () => {
-  it('uses the live APIfy source by default', () => {
+  it('uses the live APIfy source unless sample data is asked for', () => {
     assert.equal(dataSource(''), 'live');
     assert.equal(dataSource('?source=live'), 'live');
   });
@@ -39,10 +40,6 @@ describe('parseBillionaires', () => {
 
   it('rejects a payload that is not a list', () => {
     assert.throws(() => parseBillionaires('{"error":"not found"}'), /expected a list/);
-  });
-
-  it('rejects an entry without a net worth', () => {
-    assert.throws(() => parseBillionaires([{ rank: 1, name: 'x' }]), /index 0/);
   });
 });
 
@@ -72,6 +69,14 @@ describe('bubble layout', () => {
     assert.equal(bubbleRadius(sample), 69);
     assert.equal(bubbleLabel(sample), '# 1');
     assert.equal(bubbleTitle(sample), '# 1 Avery Sample ($69 B)');
+  });
+});
+
+describe('colours', () => {
+  it('keeps the 20 colours of d3 v2 category20c', () => {
+    assert.equal(CATEGORY20C.length, 20);
+    assert.equal(CATEGORY20C[0], '#3182bd');
+    assert.equal(CATEGORY20C[19], '#d9d9d9');
   });
 });
 

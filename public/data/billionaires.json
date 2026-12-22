@@ -5,7 +5,8 @@
     "country": "United States",
     "networth": "$69 B",
     "age": 72,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 2,
@@ -13,7 +14,8 @@
     "country": "Germany",
     "networth": "$61 B",
     "age": 56,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 3,
@@ -21,7 +23,8 @@
     "country": "Nigeria",
     "networth": "$44 B",
     "age": 81,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 4,
@@ -29,7 +32,8 @@
     "country": "Hong Kong",
     "networth": "$41 B",
     "age": 75,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 5,
@@ -37,7 +41,8 @@
     "country": "Italy",
     "networth": "$37.5 B",
     "age": 63,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 6,
@@ -45,7 +50,8 @@
     "country": "India",
     "networth": "$36 B",
     "age": 0,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 7,
@@ -53,7 +59,8 @@
     "country": "Australia",
     "networth": "$31 B",
     "age": 48,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 8,
@@ -61,7 +68,8 @@
     "country": "Sweden",
     "networth": "$30 B",
     "age": 52,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 9,
@@ -69,7 +77,8 @@
     "country": "Canada",
     "networth": "$26 B",
     "age": 94,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 10,
@@ -77,7 +86,8 @@
     "country": "Spain",
     "networth": "$25 B",
     "age": 67,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 11,
@@ -85,7 +95,8 @@
     "country": "Russia",
     "networth": "$24.6 B",
     "age": "",
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 12,
@@ -93,7 +104,8 @@
     "country": "France",
     "networth": "$24 B",
     "age": 58,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 13,
@@ -101,7 +113,8 @@
     "country": "Japan",
     "networth": "$22.5 B",
     "age": 77,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 14,
@@ -109,7 +122,8 @@
     "country": "Mexico",
     "networth": "$22 B",
     "age": 44,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 15,
@@ -117,7 +131,8 @@
     "country": "Brazil",
     "networth": "$20.7 B",
     "age": 69,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 16,
@@ -125,7 +140,8 @@
     "country": "United States",
     "networth": "$20 B",
     "age": 86,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 17,
@@ -133,7 +149,8 @@
     "country": "Germany",
     "networth": "$19.6 B",
     "age": 38,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 18,
@@ -141,7 +158,8 @@
     "country": "Nigeria",
     "networth": "$19 B",
     "age": 71,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 19,
@@ -149,7 +167,8 @@
     "country": "Hong Kong",
     "networth": "$18.4 B",
     "age": 60,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 20,
@@ -157,7 +176,8 @@
     "country": "Italy",
     "networth": "$18 B",
     "age": 0,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 21,
@@ -165,7 +185,8 @@
     "country": "India",
     "networth": "$17.6 B",
     "age": 83,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 22,
@@ -173,7 +194,8 @@
     "country": "Australia",
     "networth": "$17 B",
     "age": 55,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 23,
@@ -181,7 +203,8 @@
     "country": "Sweden",
     "networth": "$16.4 B",
     "age": 49,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 24,
@@ -189,7 +212,8 @@
     "country": "Canada",
     "networth": "$16 B",
     "age": 79,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 25,
@@ -197,7 +221,8 @@
     "country": "Spain",
     "networth": "$15.9 B",
     "age": 65,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 26,
@@ -205,7 +230,8 @@
     "country": "Russia",
     "networth": "$15 B",
     "age": 90,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 27,
@@ -213,7 +239,8 @@
     "country": "France",
     "networth": "$14.6 B",
     "age": 41,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 28,
@@ -221,7 +248,8 @@
     "country": "Japan",
     "networth": "$14.3 B",
     "age": 73,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 29,
@@ -229,7 +257,8 @@
     "country": "Mexico",
     "networth": "$14 B",
     "age": 57,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   },
   {
     "rank": 30,
@@ -237,6 +266,7 @@
     "country": "Brazil",
     "networth": "$13.9 B",
     "age": 62,
-    "source": "Fictional sample data"
+    "source": "Fictional sample data",
+    "image": "/img/placeholder.svg"
   }
 ]
